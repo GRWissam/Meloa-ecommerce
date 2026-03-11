@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="homepage.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magasin Meloa</title>
+    <link rel="icon" type="logo" href="pictogramme/couronne.svg">
+</head>
+
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Menu principal">
+            <div class="headerdebut">
+                <a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <div class="headermilieu" id="menu">
+                <a href="homepage.html" target="_blank" aria-label="Retour à ccueil">Accueil</a>
+                <a href="homepage.html#categories" aria-label="Voir les catégories">Catégories</a>
+                <a href="support.html" target="_blank" aria-label="Voir la page support">Support</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Panier</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Mon compte</a>
+            </div>
+
+            <div class="headerfin">
+                <a href="maintenance.html" target="_blank" aria-label="Voir le panier"><img src="pictogramme/panier.png"
+                        alt="Panier"></a>
+                <a href="maintenance.html" target="_blank" aria-label="Voir mon compte"><img
+                        src="pictogramme/compte.svg" alt="Compte"></a>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+
+        <section class="banniere">
+            <div id="grid"> <img src="images/banniere.png" alt="bannière Méloa présentant du mobilier de luxe">
+                <div>
+                    <h1>Meloa</h1>
+                    <span>Luxure et Confort.</span>
+                </div>
+            </div>
+        </section>
+        <section aria-label="Valeurs de la marque">
+            <div class="icones">
+                <div tabindex="0"><img src="pictogramme/francais.png" alt="Marque française">
+                    <p>Marque française</p>
+                </div>
+                <div tabindex="0"><img src="pictogramme/produit-bio.png" alt="Produit-bio">
+                    <p>Bio </p>
+                </div>
+                <div tabindex="0"><img src="pictogramme/a-lechelle-mondiale.png" alt="Eco-conscience">
+                    <p>Eco-conscience</p>
+                </div>
+                <div tabindex="0"><img src="pictogramme/euro.png" alt="Prix juste">
+                    <p>Prix juste</p>
+                </div>
+            </div>
+        </section>
+        <section class="sectionbg" aria-labelledby="Titre-Nouveautés">
+            <h2 id="Titre-Nouveautés"><img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">Nouveautés</h2>
+            <div class="grille1">
+                <div class="nouveaute">
+                    <a href="pageproduitcanapés1.html" aria-label="Voir le canapé gris modulaire" target="_blank"><img src="images/canapes/CGris.jpg" alt="Canapé gris modulaire">
+                        <span class="nomproduit">Fogler</span>
+                        <div class="prixcouleur">
+                            <span class="prix">919,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Gris Clair</span>
+                                <span class="rond" style="background-color: grey;" title="Gris" role="img"
+                                    aria-label="Couleur gris clair"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduittables2.html" aria-label="Voir la table en bois marron" target="_blank"><img src="images/tables/tableC0.jpg" alt="Table en bois marron">
+                        <span class="nomproduit">Montana</span>
+                        <div class="prixcouleur">
+                            <span class="prix">679,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Marron</span>
+                                <span class="rond" style="background-color: rgb(135, 91, 55);" title="Marron" role="img"
+                                    aria-label="Couleur marron"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduitlits1.html" aria-label="Voir le lit double blanc cassé" target="_blank"><img src="images/lits/lita1.jpeg" alt="Lit double blanc cassé">
+                        <span class="nomproduit">Lorea</span>
+                        <div class="prixcouleur">
+                            <span class="prix">499.95€</span>
+                            <div class="grpcouleur"><span class="couleur">Blanc Cassé</span>
+                                <span class="rond" style="background-color: rgb(255, 239, 215);" title="Blanc cassé"
+                                    role="img" aria-label="Couleur blanc cassé"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section aria-labelledby="catégories">
+            <h2 id="categories"><img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">Catégories</h2>
+            <div class="groupe">
+                <div class="gpcategorie">
+                    <a href="categorieslits.html" target="_blank" aria-label="Voir la catégorie lits"><img
+                            src="images/lits/litb2.jpeg" alt="lits design brun sable">
+                        <h3>Lits</h3>
+                    </a>
+                </div>
+                <div class="gpcategorie">
+                    <a href="categoriescanapes.html" target="_blank" aria-label="Voir la catégorie canapés"><img
+                            src="images/canapes/Lora1.jpg" alt="canapé d'angle beige crème">
+                        <h3>Canapés</h3>
+                    </a>
+                </div>
+                <div class="gpcategorie">
+                    <a href="categoriestables.html" target="_blank" aria-label="Voir la catégorie tables"><img
+                            src="images/tables/tableC0.jpg" alt="tables design en bois marron">
+                        <h3>Tables</h3>
+                    </a>
+                </div>
+                <div class="gpcategorie">
+                    <a href="categoriestabourets.html" target="_blank" aria-label="Voir la catégorie tabourets"><img
+                            src="images/tabourets/tabouretA1.jpg" alt="tabourets en bois clair">
+                        <h3>Tabourets</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="fleche">
+                <a href="#" aria-label="Retour en haut de page"><img src="pictogramme/fleche.svg"
+                        alt="Flèche vers le haut"></a>
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div>
+            <div><a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">
+                </a></div>
+
+            <a href="support.html" target="_blank">Support</a>
+        </div>
+
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            menu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('active'));
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</body>
+
+</html>

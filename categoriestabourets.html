@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="categoriespage.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catégorie Tabourets</title>
+    <link rel="icon" type="logo" href="pictogramme/couronne.svg">
+</head>
+
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Menu principal">
+            <div class="headerdebut">
+                <a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <div class="headermilieu" id="menu">
+                <a href="homepage.html" target="_blank">Accueil</a>
+                <a href="homepage.html#categories" target="_blank">Catégories</a>
+                <a href="support.html" target="_blank">Support</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Panier</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Mon compte</a>
+            </div>
+
+            <div class="headerfin">
+                <a href="maintenance.html" target="_blank" aria-label="Voir le panier"><img src="pictogramme/panier.png"
+                        alt="Panier"></a>
+                <a href="maintenance.html" target="_blank" aria-label="Voir mon compte"><img
+                        src="pictogramme/compte.svg" alt="Compte"></a>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section aria-labelledby="titre-lits">
+            <h1 id="titre-lits"><img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">Tabourets:</h1>
+            <div class="grille1">
+                <div class="nouveaute">
+                    <a href="pageproduittabourets1.html" aria-label="Voir le tabouret juna" target="_blank"><img src="images/tabourets/tabouretA1.jpg"
+                            alt="Tabouret Juna">
+                        <span class="nomproduit">Juna</span>
+                        <div class="prixcouleur">
+                            <span class="prix">169,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Beige de Lin</span>
+                                <span class="rond" style="background-color: rgb(229, 185, 150);;" title="beige de lin"
+                                    role="img" aria-label="beige de lin"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduittabourets2.html" aria-label="Voir le tabouret juna" target="_blank"><img src="images/tabourets/TabouretB1.jpg"
+                            alt="tabouret Manila">
+                        <span class="nomproduit">Manila</span>
+                        <div class="prixcouleur">
+                            <span class="prix">229,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Marron Très Foncé</span>
+                                <span class="rond" style="background-color: rgb(92, 63, 39);" title="marron très foncé"
+                                    role="img" aria-label="marron très foncé"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduittabourets3.html" aria-label="Voir le tabouret cloda" target="_blank"><img src="images/tabourets/tabouretG1.jpg" alt="tabouret juda">
+                        <span class="nomproduit">Cloda</span>
+                        <div class="prixcouleur">
+                            <span class="prix">114,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Maron Foncé</span>
+                                <span class="rond" style="background-color: rgb(103, 75, 52);" title="marron foncé"
+                                    role="img" aria-label="marron foncé"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div>
+            <div><a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+
+            <a href="support.html" target="_blank">Support</a>
+        </div>
+    </footer>
+    <script>
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            menu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('active'));
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,453 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: justify;
+    color: #37424c;
+    width: 100%;
+}
+
+main {
+    padding-top: 4.4rem;
+}
+
+a:focus,
+a:focus-visible,
+button:focus,
+.nouveaute a:focus {
+    outline: 3px solid #37424c;
+    outline-offset: 6px;
+    border-radius: 0.4rem;
+}
+
+footer a:focus {
+    outline: 3px solid white;border-radius: 0.4rem;
+}
+
+header {
+    background-color: #eddec8;
+    border-bottom: #37424c 2px solid;
+    position: fixed;
+    width: 100%;
+    z-index: 2000;
+}
+
+nav .headerdebut {
+    gap: 0;
+}
+
+nav .headerdebut p,
+footer p {
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.headerdebut a {
+    display: flex;
+    flex-direction: row;
+}
+
+.headerfin {
+    gap: 2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    position: relative;
+}
+
+img {
+    width: 1.8rem;
+}
+
+#logo {
+    width: 2.5rem;
+}
+
+nav div a {
+    color: #37424c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.headermilieu a:hover {
+    text-decoration: overline #37424c;
+}
+
+nav div {
+    display: flex;
+    gap: 1rem;
+}
+
+.pourmobile {
+    display: none;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 26px;
+    height: 3px;
+    background: #37424c;
+    border-radius: 3px;
+    transition: 0.3s, 0.2s;
+}
+
+.burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.s1 {
+    padding: 0 2rem 2rem 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-family: "IBM Plex Serif", serif;
+    text-decoration: underline solid 2px;
+    text-underline-offset: 7px;
+}
+
+.soustitre {
+    font-size: 1.5rem;
+    opacity: 80%;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.images img {
+    width: 100%;
+    border-radius: 1rem;
+    transition: 0.4s ease;
+    box-shadow: 0.4s ease;
+}
+
+.images img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.autresphotos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.caracteristiques {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.prix1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-decoration: underline solid #37424c 2px;
+}
+
+button {
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 0.3rem;
+    color: #37424c;
+    font-size: 1rem;
+    font-weight: 600;
+    border: #37424c solid 2px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #37424c;
+    color: white;
+}
+
+.pb {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 0.5rem;
+}
+
+.liste {
+    font-weight: 700;
+    font-size: 1.3rem;text-decoration: underline solid #37424c;
+}
+
+#stock {
+    display: flex; flex-direction: row;
+    font-weight: 700; align-items: center;
+}
+#stock .rond{ margin-left: 5px;width:0.9rem ;height:0.9rem ;}
+.accroche {
+    background: url(images/lits/lita1.jpeg) center/cover no-repeat;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 400;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    border-radius: 1rem;
+    font-family: "IBM Plex Serif", serif;
+    text-decoration: underline solid 2px;
+    text-underline-offset: 7px;
+}
+
+.produits {
+    padding: 1rem 2rem 2rem 2rem;
+    background-color: #eddec8;
+}
+
+h2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+section h2 {
+    font-size: 2rem;
+    font-family: "IBM Plex Serif", serif;
+    text-decoration: underline solid 2px;
+    text-underline-offset: 7px;
+}
+
+.associes {
+    display: flex;
+    gap: 3.5rem;
+}
+
+.nouveaute {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: #37424c;
+    border: #37424c solid 4px;
+    border-radius: 1.2rem;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.nouveaute:hover {
+    transform: scale(1.02);
+    filter: opacity(92%);
+}
+
+.nouveaute img {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    width: 100%;
+
+}
+
+.nouveaute a {
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+}
+
+.nomproduit {
+    text-align: center;
+    padding-top: 0.6rem;
+}
+
+.prixcouleur {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem;
+}
+
+.grpcouleur {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem
+}
+
+
+.rond {
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid white;
+    transition: 0.2s;
+}
+
+.rond:hover {
+    transform: scale(1.2);
+}
+
+.fleche {
+    display: flex;
+    justify-content: end;
+    padding: 1rem;
+}
+
+.fleche a img {
+    transition: 0.6s ease;
+}
+
+.fleche a img:hover {
+    transform: scale(1.2);
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+footer {
+    background-color: #37424c;
+}
+
+footer div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 1rem;
+    align-items: center;
+}
+
+footer div a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer div div a {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: end;
+    color: #fff;
+    text-decoration: none;
+}
+
+@media(max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+
+    .headermilieu {
+        display: none;
+    }
+
+    .pourmobile {
+        display: block;
+    }
+
+    .headermilieu.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        border-top: 2px solid #37424c;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+        animation: slideDown .5s ease;
+    }
+
+    .headermilieu.active a {
+        padding: 12px 0;
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid rgba(55, 66, 76, .08);
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-6px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .headerfin {
+        display: none;
+    }
+
+    h1 {
+        word-spacing: -2px;
+    }
+
+    .images {
+        grid-template-columns: 1fr;
+    }
+
+    .autresphotos {
+        flex-direction: row;
+        width: 48.7%;
+    }
+
+    .caracteristiques {
+        flex-direction: column;
+    }
+
+    .pb {
+        padding-bottom: 2rem;
+    }
+
+    .accroche {
+        text-align: center;
+        font-size: 2.5rem;
+    }
+}
+
+
+@media(max-width: 480px) {
+
+    .autresphotos {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .accroche {
+        font-size: 2rem;
+    }
+
+    .associes {
+        flex-direction: column;
+    }
+
+    .nouveaute {
+        width: 100%;
+    }
+}

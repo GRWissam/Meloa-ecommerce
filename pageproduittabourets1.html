@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="pageproduitslits.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabouret Juna</title>
+    <link rel="icon" type="logo" href="pictogramme/couronne.svg">
+</head>
+
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Menu principal">
+            <div class="headerdebut">
+                <a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <div class="headermilieu" id="menu">
+                <a href="homepage.html" target="_blank">Accueil</a>
+                <a href="homepage.html#categories" target="_blank">Catégories</a>
+                <a href="support.html" target="_blank">Support</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Panier</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Mon compte</a>
+            </div>
+
+            <div class="headerfin">
+                <a href="maintenance.html" target="_blank" aria-label="Voir le panier"><img src="pictogramme/panier.png"
+                        alt="Panier"></a>
+                <a href="maintenance.html" target="_blank" aria-label="Voir mon compte"><img
+                        src="pictogramme/compte.svg" alt="Compte"></a>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="s1" aria-labelledby="titre-produit">
+            <h1 id="titre-produit">Tabouret haut Juna en bois et tissu d'ameublement</h1>
+            <span class="soustitre">Un design minimaliste et confortable pour un intérieur.</span>
+            <div class="images">
+                <img src="images/tabourets/tabouretA1.jpg" alt="Tabouret haut en bois vu de face">
+                <div class="autresphotos">
+                    <img src="images/tabourets/tabouretA2.jpg" alt="Tabouret haut en bois vu de côté">
+                    <img src="images/tabourets/tabouretA3.jpg" alt="matière tissu claire">
+                </div>
+            </div>
+            <div class="caracteristiques">
+                <div class="pb">
+                    <span class="prix1" aria-label="prix 169,95€">169,95€</span>
+                    <form action="maintenance.html" method="get">
+                        <button type="submit" aria-label="Ajouter au panier">
+                            Ajouter au panier
+                        </button>
+                    </form>
+                </div>
+                <div>
+                    <span class="liste">Caractéristiques</span>
+                    <ul>
+                        <li>Matière : Bois d'hévéa</li>
+                        <li>Couleur : Marron</li>
+                        <li>Poids max. supporté : 110 Kg</li>
+                        <li>Dimensions : 105 x 43 x 48 cm</li>
+                        <li id="stock">Indisponible<span class="rond" style="background-color: red;" title="rond rouge"
+                                role="img" aria-label="rond rouge"></span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="accroche">
+                <span>Épure, confort et design contemporain</span>
+            </div>
+        </section>
+        <section class="produits" aria-labelledby="titre-associes">
+            <h2 id="titre-associes"><img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">Produits associés
+            </h2>
+            <div class="associes">
+                <div class="nouveaute">
+                    <a href="pageproduittabourets2.html" aria-label="Voir le tabouret manila"><img
+                            src="images/tabourets/TabouretB1.jpg" alt="Tabouret en bois marron foncé">
+                        <span class="nomproduit">Manila</span>
+                        <div class="prixcouleur">
+                            <span class="prix">229,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Marron Très Foncé</span>
+                                <span class="rond" style="background-color: rgb(92, 63, 39);" title="marron foncé"
+                                    role="img" aria-label="marron foncé"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduittabourets3.html" aria-label="Voir le tabouret cloda"><img
+                            src="images/tabourets/tabouretG1.jpg" alt="Tabouret marron foncé">
+                        <span class="nomproduit">Cloda</span>
+                        <div class="prixcouleur">
+                            <span class="prix">114,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Marron Foncé</span>
+                                <span class="rond" style="background-color: rgb(103, 75, 52);" title="marron foncé"
+                                    role="img" aria-label="marron foncé"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="fleche">
+                <a href="#"><img src="pictogramme/fleche.svg" alt="Retour en haut de page"></a>
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div>
+            <div><a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+
+            <a href="support.html" target="_blank">Support</a>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            menu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('active'));
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</body>
+
+</html>

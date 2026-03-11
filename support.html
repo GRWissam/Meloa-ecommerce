@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="support.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Meloa</title>
+    <link rel="icon" type="logo" href="pictogramme/couronne.svg">
+</head>
+
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Menu principal">
+            <div class="headerdebut">
+                <a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <div class="headermilieu" id="menu">
+                <a href="homepage.html" target="_blank">Accueil</a>
+                <a href="homepage.html#categories" target="_blank">Catégories</a>
+                <a href="support.html" target="_blank">Support</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Panier</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Mon compte</a>
+            </div>
+
+            <div class="headerfin">
+                <a href="maintenance.html" target="_blank" aria-label="Voir le panier"><img src="pictogramme/panier.png"
+                        alt="Panier"></a>
+                <a href="maintenance.html" target="_blank" aria-label="Voir mon compte"><img
+                        src="pictogramme/compte.svg" alt="Compte"></a>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+
+        <section aria-labelledby="support-titre">
+            <h1><img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">Support:</h1>
+            <div class="centrage">
+                <div class="contactbox">
+
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="23a6bfb6-1d57-4749-ad6a-5272107669fd">
+
+                        <div class="netp">
+                            <div> <label for="nom">Nom:</label>
+                                <input type="text" name="Nom" id="nom" required>
+                            </div>
+                            <div> <label for="prénom">Prénom:</label>
+                                <input type="text" name="prénom" id="prénom" required>
+                            </div>
+                        </div>
+                        <div class="eett">
+                            <div> <label for="email"> Email:</label>
+                                <input type="text" name="Email" id="email" required>
+                            </div>
+                            <div><label for="Telephone"> Téléphone:</label>
+                                <input type="number" name="Telephone" id="Telephone" required>
+                            </div>
+                        </div>
+                        <div><label for="message">Message:</label><textarea name="Champ de texte"
+                                id="message"></textarea></div>
+                        <div class="checkbox"><input type="checkbox" name="contact" id="contact"><label
+                                for="contact">J'accepte
+                                d'être recontacté</label></div>
+                                <div id="bouton"><button type="submit" aria-label="Envoyer le formulaire">Envoyer !</button></div>
+
+                    </form>
+                    
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+    <footer role="contentinfo">
+        <div>
+            <div><a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+
+            <a href="support.html" target="_blank">Support</a>
+        </div>
+    </footer>
+    <script>
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            menu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('active'));
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</body>
+
+</html>

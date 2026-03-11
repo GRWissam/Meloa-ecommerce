@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="categoriespage.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catégorie Lits</title>
+    <link rel="icon" type="logo" href="pictogramme/couronne.svg">
+</head>
+
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Menu principal">
+            <div class="headerdebut">
+                <a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <div class="headermilieu" id="menu">
+                <a href="homepage.html" target="_blank">Accueil</a>
+                <a href="homepage.html#categories" target="_blank">Catégories</a>
+                <a href="support.html" target="_blank">Support</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Panier</a>
+                <a href="maintenance.html" class="pourmobile" target="_blank">Mon compte</a>
+            </div>
+
+            <div class="headerfin">
+                <a href="maintenance.html" target="_blank" aria-label="Voir le panier"><img src="pictogramme/panier.png"
+                        alt="Panier"></a>
+                <a href="maintenance.html" target="_blank" aria-label="Voir mon compte"><img
+                        src="pictogramme/compte.svg" alt="Compte"></a>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section aria-labelledby="titre-lits">
+            <h1 id="titre-lits"><img src="pictogramme/couronne.svg" alt="Meloa logo" id="logo">Lits:</h1>
+            <div class="grille1">
+                <div class="nouveaute">
+                    <a href="pageproduitlits1.html" aria-label="Voir le lit double blanc crème" target="_blank"><img src="images/lits/lita1.jpeg"
+                            alt="Lit double blanc crème">
+                        <span class="nomproduit">Lorea</span>
+                        <div class="prixcouleur">
+                            <span class="prix">499,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Blanc Crême</span>
+                                <span class="rond" style="background-color: rgb(255, 239, 215);" title="blanc crème"
+                                    role="img" aria-label="blanc crème"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduitlits2.html" aria-label="Voir le lit double brun sable" target="_blank"><img src="images/lits/litb1.jpeg"
+                            alt="Lit double brun sable">
+                        <span class="nomproduit">Norena</span>
+                        <div class="prixcouleur">
+                            <span class="prix">549,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Brun sable</span>
+                                <span class="rond" style="background-color: rgb(190, 146, 109);" title="brun sable"
+                                    role="img" aria-label="brun sable"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="nouveaute">
+                    <a href="pageproduitlits3.html" aria-label="Voir le lit double blanc crème arrondi" target="_blank"><img src="images/lits/litc1.jpg" alt="Lit double blanc crème arrondi">
+                        <span class="nomproduit">Abiel</span>
+                        <div class="prixcouleur">
+                            <span class="prix">849,95€</span>
+                            <div class="grpcouleur"><span class="couleur">Blanc Crême</span>
+                                <span class="rond" style="background-color: rgb(255, 239, 215);" title="blanc crême"
+                                    role="img" aria-label="blanc crême"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div>
+            <div><a href="homepage.html" target="_blank" aria-label="Retour à la page d'accueil Meloa">
+                    <p id="marque">Meloa</p>
+                    <img src="pictogramme/couronne_blanche.svg" alt="Meloa logo" id="logo">
+                </a>
+            </div>
+
+            <a href="support.html" target="_blank">Support</a>
+        </div>
+    </footer>
+    <script>
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            menu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('active'));
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove('active');
+                burger.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    </script>
+</body>
+
+</html>
